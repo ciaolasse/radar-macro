@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: radar-macro
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+bcb:
+  sgs:
+    base-url: https://api.bcb.gov.br/dados/serie/bcdata.sgs
+    timeout-connect: 5s
+    timeout-read: 10s
