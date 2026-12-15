@@ -16,6 +16,6 @@ springdoc:
 
 bcb:
   sgs:
-    base-url: https://api.bcb.gov.br/dados/serie/bcdata.sgs
+    base-url: https://api.bcb.gov.br/dados/serie
     timeout-connect: 5s
     timeout-read: 10s
